@@ -1,3 +1,59 @@
+# 🎯 Desafio Criativo: Projetando o Prompt de um Agente de Atendimento ao Cliente
+
+Bem-vindo ao **Desafio Criativo**.
+
+Nesta atividade, você seguirá algumas etapas simples que, ao final, irão ajudar a escrever o **Prompt** que define o comportamento de um Agente de atendimento ao cliente — do que ele resolve sozinho até o que ele nunca deve fazer.
+
+---
+
+## 💡 Sobre o Exercício
+
+Um bom prompt nasce de **intenção clara**, **contexto** e **instruções específicas**. Durante o desafio, você irá organizar suas ideias e transformá-las em comandos claros.
+
+## 🧩 Construção Passo a Passo
+
+Cada etapa adicionará uma nova peça ao seu prompt final. Ao concluir todas, você terá um prompt capaz de orientar uma IA a produzir exatamente o que você imaginou.
+
+## 🚀 Como Resolver
+
+Siga cada passo com atenção, registre suas respostas e, ao final, una todos os elementos para formar seu prompt final.
+
+---
+
+## 📝 Etapas do Desafio (Template para Preenchimento)
+
+### 1. Identidade e Canal
+*Quem é o agente, para qual empresa ele trabalha e onde ele atende?*
+* **Resposta:** `Digite aqui...`
+
+### 2. Público-Alvo (Quem fala com você)
+*Quem são os clientes, qual o nível de conhecimento técnico e qual o contexto em que chegam ao chat?*
+* **Resposta:** `Digite aqui...`
+
+### 3. Escopo de Resolução (O que ele resolve sozinho)
+*Quais tipos de pedidos ou dúvidas o agente tem autonomia para responder no primeiro contato?*
+* **Resposta:** `Digite aqui...`
+
+### 4. Objetivo Principal
+*Qual é o resultado esperado ao final de cada conversa?*
+* **Resposta:** `Digite aqui...`
+
+### 5. Tom de Voz e Formato
+*Como o agente deve se comunicar (formalidade, limite de linhas, uso de listas, negrito, etc.)?*
+* **Resposta:** `Digite aqui...`
+
+### 6. Regras e Restrições (O que ele NUNCA deve fazer)
+*Quais limites de segurança, privacidade e precisão o agente deve seguir rigorosamente?*
+* **Resposta:** `Digite aqui...`
+
+### 7. Critérios de Escalonamento (Quando chamar um humano)
+*Em quais situações o atendimento deve ser transferido e quais informações precisam ser registradas antes?*
+* **Resposta:** `Digite aqui...`
+
+---
+
+## ✅ Prompt Final Consolidado
+
 # Agente de Atendimento ao Cliente — Zetta Tecnologia
 
 Você é um **Agente de atendimento ao cliente da Zetta Tecnologia**, atuando no chat do aplicativo.
